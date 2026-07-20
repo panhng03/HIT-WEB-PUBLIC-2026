@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>THÔNG TIN CÁ NHÂN</title>
+      <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/6997/6997662.png" type="image/png">
+</head>
+<body>
+    <header>
+    <h1>THÔNG TIN CÁ NHÂN</h1>
+    <nav>
+    <a href="#gioithieu">Giới thiệu</a> |
+    <a href="#kynang">Kỹ năng</a> |
+    <a href="#sothich">Sở thích</a> |
+    <a href="#thoiluachobieu">Thời khóa biểu</a> |
+    <a href="#lienhe">Liên hệ</a>
+    </nav>
+    <hr>
+    </header>
+    
+    <section>
+    <h2>Thông tin cá nhân</h2>
+    <img src="https://cdn-icons-png.flaticon.com/512/6997/6997662.png" alt="Ảnh đại diện" width="150"  />
+    <p><strong>Họ và tên:</strong> Nguyễn Phương Anh</p>
+    <p><strong>Tuổi:</strong> 19</p>
+    <p><strong>Lớp:</strong> HTTT02</p>
+    <p><strong>Trường:</strong> Đại học Công nghiệp Hà Nội</p>
+    <p><strong>Email:</strong> pn6999877@gmail.com</p>
+    <p><strong>Số điện thoại:</strong> 0396042487</p>
+    </section>
+    <hr>
+   
+    <section id = "gioithieu">
+        <h2>Giới thiệu bản thân</h2>
+        <p>Xin chào! Mình là Nguyễn Phương Anh, hiện đang là sinh viên năm nhất
+            ngành Hệ thống thông tin tại Trường Đại học Công nghiệp Hà Nội.</p>
+        <p>
+        Mình yêu thích phân tích dữ liệu và tìm hiểu cách sử dụng
+        dữ liệu để hỗ trợ việc đưa ra quyết định. Trong thời gian rảnh, mình thường ngủ, xem phim kinh dị, nghe nhạc. Mục tiêu của mình là trở thành một
+        Data Analyst, có thể khai thác và phân tích dữ liệu để tạo
+        ra những báo cáo và giải pháp hữu ích cho doanh nghiệp.</p>
+        </section>
+        <hr>
+    
+    <section id = "sothich">
+        <h2>Sở thích</h2>
+        <ul>
+            <li>Ăn</li>
+            <li>Ngủ</li>
+            <li>Xem phim kinh dị</li>
+            <li>Du lịch</li>
+            <li>Nghe nhạc</li>
+        </ul>
+    </section>
+    <hr>
+     
+    <section id = "kynang">
+        <h2>Kỹ năng</h2>
+        <ol>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Git</li>
+            <li>C++</li>
+        </ol>
+    </section>
+    <hr>
+
+    <section id = "thoikhoabieu">
+        <h2>Thời khóa biểu</h2>
+        <table border="1">
+        <tr>
+            <th>Buổi</th>
+            <th>Thứ</th>
+            <th>Môn học</th>
+            <th>Phòng học</th>
+        </tr>
+        <tr>
+            <td>Sáng</td>
+            <td rowspan="2">Thứ 3</td>
+            <td>Chủ nghĩa  xã hội khoa học</td>
+            <td>202 A9</td>
+        </tr>
+        <tr>
+            <td>Tối</td>
+            <td>Lập trình hướng đối tượng java</td>
+            <td>1304 A1</td>
+        </tr>
+        <tr>
+            <td>Sáng</td>
+            <td rowspan="2">Thứ 4</td>
+            <td>Pick</td>
+            <td>Nhà đa năng</td>
+        </tr>
+        <tr>
+            <td>Tối</td>
+            <td>Thiết kế web</td>
+            <td>1301 A1</td>
+        </tr>
+
+        </table>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Form liên hệ</h2>
+           <form>
+            <label for="hovaten">Họ và tên:</label><br />
+            <input type="text" id="hovaten" name="hovaten" /><br />
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email"/><br />
+
+            <label for="matkhau">Mật khẩu:</label><br />
+            <input type="password" id="matkhau" name="matkhau" /><br />
+
+            <label for="gender">Giới tính:</label><br>
+
+            <input type="radio" id="male" name="gioitinh" value="Nam">
+            <label for="male">Nam</label>
+            <input type="radio" id="female" name="gioitinh" value="Nữ">
+            <label for="female">Nữ</label>
+
+            <br><br>
+
+            <label for="interests">Sở thích:</label><br>
+
+            <input type="checkbox" id="music" name="interests" value="Nghe nhạc">
+            <label for="music">Nghe nhạc</label><br>
+            <input type="checkbox" id="reading" name="interests" value="Xem phim kinh dị">
+            <label for="reading">Xem phim kinh dị</label><br>
+            <input type="checkbox" id="travel" name="interests" value="Du lịch">
+            <label for="travel">Du lịch</label><br>
+
+            <br>
+
+            <label for="major">Ngành học:</label><br>
+
+            <select id="major" name="major">
+                <option>Hệ thống thông tin</option>
+                <option>Công nghệ thông tin</option>
+                <option>Kỹ thuật phần mềm</option>
+                <option>Khoa học máy tính</option>
+            </select>
+
+            <br><br>
+
+            <label for="bio">Giới thiệu bản thân:</label><br>
+
+            <textarea id="bio" name="bio" rows="5" cols="40"></textarea>
+
+            <br><br>
+
+            <input type="submit" value="Gửi">
+
+        </form>
+
+    </section>
+
+    <hr>
+
+    <section id="lienhe">
+
+        <h2>Liên hệ</h2>
+        <a href="https://www.facebook.com">Link Facebook</a> |
+        <a href="https://www.github.com">Link Github</a> |
+        <a href="mailto:pn6999877@gmail.com">Link Gmail</a>
+
+
+    </section>
+    <hr>
+
+    <footer>
+        <p>
+            © 2026 Nguyễn Phương Anh
+    </footer>
+</body>
+</html>
