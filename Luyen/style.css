@@ -1,0 +1,84 @@
+:root {
+  /* Color */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-primary-light: #eff6ff;
+  --color-secondary: #7c3aed;
+  --color-secondary-hover: #6d28d9;
+  --color-secondary-light: #f5f3ff;
+  --color-accent: #943700;
+  --color-accent-light: #ffede6;
+  --color-error: #dc2626;
+  --color-error-light: #ffdad6;
+  --color-text: #191c1e;
+  --color-text-secondary: #434655;
+  --color-text-muted: #737686;
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* Background */
+  --background-primary: #ffffff;
+  --background-secondary: #f7f9fb;
+  --background-tertiary: #f2f4f6;
+  --background-surface: #eceef0;
+  --background-surface-high: #e6e8ea;
+  --background-surface-highest: #e0e3e5;
+  --background-dark: #2d3133;
+
+  /* Border */
+  --border-color: #c3c6d7;
+  --border-color-light: #e0e3e5;
+  --border-color-dark: #737686;
+
+  /* Gradient */
+  --gradient-primary: linear-gradient(45deg, #2563eb, #7c3aed);
+  --gradient-button: linear-gradient(45deg, #2563eb, #7c3aed);
+
+  /* Typography */
+  --font-family-primary: "Inter", sans-serif;
+  --font-size-heading-xl: 48px;
+  --font-size-heading-lg: 32px;
+  --font-size-heading-md: 20px;
+  --font-size-body-lg: 18px;
+  --font-size-body-md: 16px;
+  --font-size-body-sm: 14px;
+  --font-size-label: 12px;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --line-height-heading-xl: 56px;
+  --line-height-heading-lg: 40px;
+  --line-height-heading-md: 28px;
+  --line-height-body-lg: 28px;
+  --line-height-body-md: 24px;
+  --line-height-body-sm: 20px;
+  --line-height-label: 16px;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-container: 20px;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 16px;
+  --radius-2xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadow */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 16px 32px rgba(0, 0, 0, 0.16);
+
+  /* Transition */
+  --transition-fast: 150ms ease;
+  --transition-normal: 300ms ease;
+  --transition-slow: 500ms ease;
+}

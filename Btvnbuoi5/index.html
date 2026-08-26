@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyWebsite</title>
+    <link rel = "stylesheet"href = "style.css">
+    <link rel = "stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>
+            <i class="fa-solid fa-code"></i>
+            My Website
+        </h1>
+        <p>Website sử dụng HTML Semantic + CSS Grid</p>
+        </div>
+    </header>
+    <nav>
+        <ul>
+            <li>
+                <a href ="#">
+                    <i class="fa-solid fa-house-chimney"></i>
+                    Home
+                </a>
+            </li>
+
+            <li class ="menu-cha">
+                <a href = "#">
+                    <i class ="fa-solid fa-box"></i>
+                    Products
+                </a>
+
+                <ul class="menu-con">
+                    <li>
+                        <a href ="#">Laptop</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Điện thoại</a>
+                    </li>
+
+                    <li class ="menu-cha">
+                        <a href ="#">
+                            Phụ kiện
+                            <i class="fa-regular fa-headphones"></i>
+                        </a>
+
+                        <ul class="menu-con menu cap 3">
+                            <li>
+                                <a href="#">Bàn phím</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Chuột</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Tai nghe</a>
+                            </li>
+                        </ul>
+                    </li>
+                </ul>
+            </li>
+
+            <li class="menu-cha">
+                <a href="#">
+                    <i class="fa-solid fa-list"></i>
+                    Categories
+
+                </a>
+
+                <ul class="menu-con">
+                    <li>
+                        <a href="#">Lập trình</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Thiết kế</a>
+                    </li>
+
+                    <li>
+                        <a href="#">Công nghệ</a>
+                    </li>
+                </ul>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-regular fa-newspaper"></i>
+                    News
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-regular fa-address-book"></i>
+                    Contact
+                </a>
+            </li>
+        </ul>`
+    </nav>
+
+    <div class="layout">
+        <aside>
+            <h2>
+                <i class="fa-solid fa-bars"></i>
+                Sidebar
+            </h2>
+
+            <div class="sidebar-box">
+
+                <h3>
+                    <i class="fa-regular fa-folder"></i>
+                    Folder
+                </h3>
+
+                <a href="#">
+                    <i class="fa-solid fa-laptop"></i>
+                    Laptop
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-mobile"></i>
+                    Phone
+                </a>
+
+                <a href="#">
+                    <i class="fa-solid fa-headphones"></i>
+                    Electronic accessories
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-windows"></i>
+                    Software
+                </a>
+
+                <h3>
+                    <i class="fa-solid fa-star"></i>
+                    Top post
+                </h3>
+
+                <a href="#">HTML Semantic la gi?</a>
+                <a href="#">CSS Grid co ban</a>
+                <a href="#">Flexbox va Grid</a>
+                <a href="#">Responsive Website</a>
+
+                <h4>
+                    <i class="fa-solid fa-link"></i>
+                    Links
+                </h4>
+                
+                <a href="#">
+                    <i class="fa-brands fa-facebook"></i>
+                    Facebook
+                </a>
+                <a href="#">
+                    <i class="fa-brands fa-github"></i>
+                    Github
+                </a>
+                <a href="#">
+                    <i class="fa-brands fa-youtube"></i>
+                    YouTube
+                </a>
+            </div>
+            
+        </aside>
+
+        <main>
+            <section class="banner">
+                <div class="banner-text">
+                    <small>FRONTEND DEVELOPMENT</small>
+
+                    <h2>HTML Semantic & CSS Grid</h2>
+                    <p>Xay dung website hien dai bang HTML Semantic, CSS Grid va Front Awesome</p>
+
+                    <button>
+                        Kham pha ngay
+                        <i class="fa-solid fa-arrow-right-long"></i>
+
+                    </button>
+                </div>
+
+                <div class="banner-icon">
+                    <i class="fa-solid fa-laptop"></i>
+                </div>
+            </section>
+
+            <section class="product">
+                <div class="title">
+                    <small>FEATURED PRODUCTS</small>
+                    <h2>San pham noi bat</h2>
+                </div>
+
+                <a href="#" class="view-all">
+                    Xem tat ca san pham
+                    <i class="fa-solid fa-arrow-right-long"></i>
+                </a>
+
+            <div class="product-grid">
+                <article class="card">
+
+                    <div class="card-icon">
+                        <i class="fa-solid fa-laptop"></i>
+                        <span>HOT</span>
+                </div>
+
+                <div class="card-content">
+                    <small>LAPTOP</small>
+                    <h3>Laptop Developer</h3>
+                    <p>Laptop manh me danh cho lap trinh vien va phat trien phan mem</p>
+
+                    <div class="card-bottom">
+                        <strong>26.000.000 VND</strong>
+                        <button>-
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">
+                    <i class="fa-solid fa-mobile"></i>
+                </div>
+
+                <div class="card-content">
+                    <small>SMARTPHONE</small>
+                    <h3>Smartphone Pro</h3>
+                    <p>Điện thoại thông minh cao cấp với camera chất lượng cao</p>
+
+                    <div class="card-bottom">
+                        <strong>18.000.000 VND</strong>
+                        <button>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">
+                    <i class="fa-solid fa-keyboard"></i>
+                </div>
+
+                <div class="card-content">
+                    <small>KEYBOARD</small>
+                    <h3>Keyboard Pro</h3>
+                    <p>Bàn phím cơ cao cấp với phản hồi nhanh và độ bền cao</p>
+
+                    <div class="card-bottom">
+                        <strong>500.000 VND</strong>
+                        <button>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-icon">
+                    <i class="fa-solid fa-headphones"></i>
+                </div>
+
+                <div class="card-content">
+                    <small>ACCESSORY</small>
+                    <h3>Wireless Headphones</h3>
+                    <p>Tai nghe chất lượng cao với âm thanh sống động và thoải mái khi đeo</p>
+
+                    <div class="card-bottom">
+                        <strong>1.800.000 VND</strong>
+                        <button>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                    </div>
+                </div>
+             </article>
+            </div>
+            </section>
+
+            <section class="about">
+                <small>ABOUT</small>
+                <h2>HTML Semantic</h2>
+                <div class="about-grid">
+                    <article class="about-card">
+                        <i class="fa-solid fa-code"></i>
+                        <div>
+                            <h3>HTML Semantic</h3>
+                            <p>Su dung cac the html co y nghia nhu header, nav, main, aside, section, article va footer</p>
+
+                        </div>
+                    </article>
+
+                    <article class="about-card">
+                        <i class="fa-brands fa-bootstrap"></i>
+                        <div>
+                            <h3>CSS Grid</h3>
+                            <p>Su dung Grid de xay dung layout hai cot gom Sidebar va main</p>
+                        </div>
+                    </article>
+
+                    <article class="about-card">
+                        <i class="fa-brands fa-font-awesome"></i>
+                        <div>
+                            <h3>Font Awesome</h3>
+                            <p>Su dung Font Awesome de tao he thong icon dong nhat</p>
+                        </div>
+                    </article>
+
+                    <article class="about-card">
+                        <i class="fa-solid fa-comment"></i>
+                        <div>
+                            <h3>Responsive</h3>
+                            <p>layout tu dong thay doi tren man hinh tablet va mobile</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class=""footer>
+        <div class="footer-container">
+            <section class="footer-column">
+                <div class="footer-logo">
+                    <i class="fa-solid fa-code"></i>
+                    MyWebsite
+                </div>
+                <p>Website hoc HTML, CSS va Frontend danh cho nguoi moi</p>
+                <div class="social">
+                </div>
+        </div>
+        </section>
+
+        <div class="footer-item">
+            <strong>Lien ket</strong>
+
+            <a hrefr="#">Facebook</a>
+            <a href="#">Github</a>
+            <a href="#">Youtube</a>
+        </div>
+
+        <div class="footer-item">
+            <strong>San pham</strong>
+
+            <a href="#">Laptop</a>
+            <a href="#">Dien thoai</a>
+            <a href="#">Phu kien</a>
+        </div>
+
+        <div class="footer-item">
+            <strong>Lien he</strong>
+            <a href="#">Email</a>
+            <a href="#">Hotline</a>
+            <a href="#">Dia chi</a>
+        </div>
+    </footer>
+   
+</body>
+</html>
